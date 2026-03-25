@@ -1,0 +1,14 @@
+# --- .NET Build Folders ---
+[Bb]in/
+[Oo]bj/
+
+# --- Visual Studio Code settings ---
+.vscode/
+
+# --- User-specific files ---
+*.user
+*.userosscache
+*.sln.doccache
+
+# --- Temporary files ---
+.DS_Store
